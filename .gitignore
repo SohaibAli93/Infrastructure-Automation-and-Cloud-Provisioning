@@ -1,0 +1,72 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfstate.backup
+crash.log
+crash.*.log
+*.plan
+
+# Terraform variable files and secrets
+*.tfvars
+*.auto.tfvars
+!example.tfvars
+
+# Terraform overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform lock file
+# Keep .terraform.lock.hcl committed for provider reproducibility
+# Do not ignore it
+
+# AWS credentials
+.aws/
+.aws-credentials
+credentials
+config
+
+# AWS secret files
+*.pem
+*.key
+*.p12
+*.pfx
+
+# SSH keys
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# Ansible
+*.retry
+vault_password.txt
+.vault_pass
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
